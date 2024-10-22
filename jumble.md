@@ -12,8 +12,20 @@
     - ピン打ち
       + 現在地から XXX m 以内とか 
     - マップに対応したサイト URL を添付
+  + 経路表示機能
+    - 現在地から
   + カテゴリ検索機能
     - グルメ
     - 観光
     - 絶景
 
+* 実装方法
+  + google map api
+    - 月額 200ドルまで
+  + openstreetmap
+    - 無料
+    - クレジットをつける必要あり（重要）
+
+* 参考
+  + オープンストリートマップでオリジナル地図を作成しよう | mLAB
+    - https://mukai-lab.info/pages/tech/leaflet/leaflet/
