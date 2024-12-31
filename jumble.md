@@ -34,6 +34,11 @@
     - 最有力候補だった
     - レイヤーを追加できるのだが、10個まで
     - 各レイヤーにつき、場所は 2000 箇所まで
+  + uMap
+    - https://umap.openstreetmap.fr/ja/
+    - ライセンス（http://dohokugeo.blogspot.com/2014/12/umap_99.html）
+    - umapを使ったフリーマイマップの作り方（https://www.slideshare.net/slideshow/umap-71621343/71621343）
+    - あなたのお勧めマップ作ってみよう！ OpenStreetMap活用編 uMap（https://www.slideshare.net/slideshow/openstreetmap-umap/122661064）
 
 制限に行き次第別の検討をしなくてはならない  
 場所の検索（緯度経度がしっかりしていれば、別の方法でも問題ない）  
