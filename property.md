@@ -18,6 +18,7 @@
     - タイトル ＋ URL
     - google map で行き先を調べるみたいなリンク
       + https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}
+      + https://www.google.com/maps/dir/?api=1&destination=${keyword}
   + 位置情報
     - Google MyMap の値
 
